@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Evelyn Zhao's blog — writing about systems, tools, and software culture." />
+  <meta name="author" content="Evelyn Zhao" />
+  <meta name="theme-color" content="#0c0c0c" />
+  <title>Blog — Evelyn Zhao</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Unbounded:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-bracket">[</span>EZ<span class="logo-bracket">]</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">~/home</a></li>
+      <li><a href="index.html#about">~/about</a></li>
+      <li><a href="blog.html" class="active">~/blog</a></li>
+      <li><a href="index.html#contact">~/contact</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- BLOG HERO -->
+  <section class="page-hero">
+    <div class="hero-grid-lines" aria-hidden="true"></div>
+    <div class="page-hero-inner">
+      <div class="terminal-prompt">
+        <span class="prompt-path">~/evelyn-zhao/blog</span>
+        <span class="prompt-sym"> $ </span>
+        <span class="prompt-cmd">ls -la posts/</span>
+      </div>
+      <h1 class="page-title">Writing<span class="dot-accent">.</span></h1>
+      <p class="page-sub">Technical deep dives, project post-mortems, and the occasional hot take on software culture.</p>
+    </div>
+  </section>
+
+  <!-- FEATURED POST -->
+  <section class="blog-featured">
+    <div class="blog-inner">
+      <div class="featured-label">// pinned post</div>
+      <article class="featured-post">
+        <div class="featured-post-img">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80" alt="Circuit board close-up" />
+        </div>
+        <div class="featured-post-body">
+          <div class="post-meta">
+            <span class="post-tag">systems</span>
+            <span class="post-date">2024-11-08</span>
+            <span class="post-read">12 min read</span>
+          </div>
+          <h2 class="post-title">Why I Rewrote My Side Project in Rust (And What I Learned)</h2>
+          <p class="post-excerpt">Six months ago I had a perfectly fine Go service that handled ~5k req/s. I rewrote it in Rust not because I needed to, but because I wanted to understand what the fuss was about. Here's the honest retrospective.</p>
+          <a href="#" class="btn">read_post →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ALL POSTS -->
+  <section class="blog-list-section">
+    <div class="blog-inner">
+      <div class="blog-filter">
+        <span class="filter-label">// filter by tag</span>
+        <div class="filter-btns">
+          <button class="filter-btn active" data-tag="all">all</button>
+          <button class="filter-btn" data-tag="systems">systems</button>
+          <button class="filter-btn" data-tag="tools">tools</button>
+          <button class="filter-btn" data-tag="culture">culture</button>
+          <button class="filter-btn" data-tag="books">books</button>
+        </div>
+      </div>
+
+      <div class="post-list" id="postList">
+
+        <article class="post-row" data-tag="tools">
+          <div class="post-row-left">
+            <span class="post-tag">tools</span>
+            <h3 class="post-row-title">Building a CLI That Doesn't Suck</h3>
+            <p class="post-row-excerpt">Most developer CLIs are an afterthought. Here's a design philosophy I've developed after building (and using) dozens of them.</p>
+          </div>
+          <div class="post-row-right">
+            <span class="post-row-date">2024-10-22</span>
+            <span class="post-row-read">8 min</span>
+            <a href="#" class="post-arrow">→</a>
+          </div>
+        </article>
+
+        <article class="post-row" data-tag="systems">
+          <div class="post-row-left">
+            <span class="post-tag">systems</span>
+            <h3 class="post-row-title">What Taking CS162 (OS) Changed About How I Write Code</h3>
+            <p class="post-row-excerpt">You don't truly understand locks until you've spent 4 hours debugging a deadlock at 2am before a project deadline.</p>
+          </div>
+          <div class="post-row-right">
+            <span class="post-row-date">2024-09-15</span>
+            <span class="post-row-read">10 min</span>
+            <a href="#" class="post-arrow">→</a>
+          </div>
+        </article>
+
+        <article class="post-row" data-tag="culture">
+          <div class="post-row-left">
+            <span class="post-tag">culture</span>
+            <h3 class="post-row-title">The Hype Cycle Is a Treadmill</h3>
+            <p class="post-row-excerpt">Every year there's a new framework, language, or paradigm that "changes everything." Here's my framework for evaluating what's worth learning.</p>
+          </div>
+          <div class="post-row-right">
+            <span class="post-row-date">2024-08-03</span>
+            <span class="post-row-read">6 min</span>
+            <a href="#" class="post-arrow">→</a>
+          </div>
+        </article>
+
+        <article class="post-row" data-tag="books">
+          <div class="post-row-left">
+            <span class="post-tag">books</span>
+            <h3 class="post-row-title">Notes on "Designing Data-Intensive Applications"</h3>
+            <p class="post-row-excerpt">Chapter-by-chapter takeaways and the things I immediately started thinking about differently after reading Kleppmann's masterpiece.</p>
+          </div>
+          <div class="post-row-right">
+            <span class="post-row-date">2024-07-19</span>
+            <span class="post-row-read">15 min</span>
+            <a href="#" class="post-arrow">→</a>
+          </div>
+        </article>
+
+        <article class="post-row" data-tag="tools">
+          <div class="post-row-left">
+            <span class="post-tag">tools</span>
+            <h3 class="post-row-title">My Neovim Setup in 2024 (and Why I'm Sticking With It)</h3>
+            <p class="post-row-excerpt">A tour of my config, the plugins I actually use, and a defense of terminal-first development in the age of VSCode AI extensions.</p>
+          </div>
+          <div class="post-row-right">
+            <span class="post-row-date">2024-06-11</span>
+            <span class="post-row-read">7 min</span>
+            <a href="#" class="post-arrow">→</a>
+          </div>
+        </article>
+
+        <article class="post-row" data-tag="systems">
+          <div class="post-row-left">
+            <span class="post-tag">systems</span>
+            <h3 class="post-row-title">How TCP Actually Works: A Visual Explainer</h3>
+            <p class="post-row-excerpt">I drew 47 diagrams trying to understand TCP's congestion control for my networks class. Here are the 8 that actually helped.</p>
+          </div>
+          <div class="post-row-right">
+            <span class="post-row-date">2024-05-30</span>
+            <span class="post-row-read">11 min</span>
+            <a href="#" class="post-arrow">→</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>Evelyn Zhao &copy; <span id="year"></span></span>
+    <span class="footer-mid">Built with HTML + CSS + JS. No frameworks.</span>
+    <nav class="footer-nav">
+      <a href="index.html">home</a>
+      <a href="blog.html">blog</a>
+    </nav>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

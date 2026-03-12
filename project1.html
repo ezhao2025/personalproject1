@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Evelyn Zhao — Statistics Student and professional sidequester based at UC Berkeley." />
+  <meta name="author" content="Evelyn Zhao" />
+  <meta name="keywords" content="statistics, CS, Berkeley, personal site, blog, developer" />
+  <meta name="theme-color" content="#0c0c0c" />
+  <title>Evelyn Zhao</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Unbounded:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- SCANLINE OVERLAY -->
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-bracket">[</span>AC<span class="logo-bracket">]</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">~/home</a></li>
+      <li><a href="#about">~/about</a></li>
+      <li><a href="blog.html">~/blog</a></li>
+      <li><a href="#contact">~/contact</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-noise"></div>
+    <div class="hero-grid-lines" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="terminal-prompt">
+        <span class="prompt-path">~/evelyn-zhao</span>
+        <span class="prompt-sym"> $ </span>
+        <span class="prompt-cmd" id="typedCmd"></span><span class="cursor-block" id="cursorBlock">█</span>
+      </div>
+      <h1 class="hero-heading">
+        <span class="line-one">Evelyn</span><br>
+        <span class="line-two">Zhao<span class="dot-accent">.</span></span>
+      </h1>
+      <p class="hero-tagline">CS @ Berkeley &nbsp;·&nbsp; I build things and write about it.</p>
+      <div class="hero-links">
+        <a href="#about" class="btn">about_me</a>
+        <a href="blog.html" class="btn btn-ghost">read_blog →</a>
+      </div>
+    </div>
+
+    <aside class="hero-stats" aria-label="Quick stats">
+      <div class="stat">
+        <span class="stat-val">3rd</span>
+        <span class="stat-label">year</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-val">12+</span>
+        <span class="stat-label">projects</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-val">∞</span>
+        <span class="stat-label">coffee</span>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-header">
+      <span class="sec-num">01</span>
+      <h2 class="sec-title">About</h2>
+      <div class="sec-rule"></div>
+    </div>
+
+    <div class="about-layout">
+      <div class="about-img-col">
+        <div class="img-frame">
+          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&q=80" alt="Coding at a desk" />
+          <div class="img-label">// at work</div>
+        </div>
+        <div class="img-frame img-frame-sm">
+          <img src="https://images.unsplash.com/photo-1519682577862-22b62b24e493?w=300&q=80" alt="Stack of books" />
+          <div class="img-label">// reading pile</div>
+        </div>
+      </div>
+
+      <div class="about-body">
+        <p class="about-intro">I'm a third-year CS student at UC Berkeley, deep in systems programming and building web things that feel <em>fast</em>. Started coding at 14 with terrible Flash games — the code is slightly less terrible now.</p>
+
+        <p>Academic interests: distributed systems, compilers, and developer tooling. Outside school I freelance, contribute to open source, and mentor incoming students through CalHacks.</p>
+
+        <div class="callout">
+          <span class="callout-label">// status</span>
+          Interning at a stealth infra startup, taking CS186 (databases), and working on too many side projects simultaneously.
+        </div>
+
+        <h3 class="list-heading">// tech stack</h3>
+        <ul class="tag-list">
+          <li>Rust</li><li>Go</li><li>TypeScript</li><li>Python</li>
+          <li>React</li><li>PostgreSQL</li><li>Docker</li><li>Linux</li>
+        </ul>
+
+        <h3 class="list-heading">// currently reading</h3>
+        <ul class="book-list">
+          <li><span class="bk-num">01</span>Designing Data-Intensive Applications — Kleppmann</li>
+          <li><span class="bk-num">02</span>The Pragmatic Programmer — Hunt &amp; Thomas</li>
+          <li><span class="bk-num">03</span>Exhalation — Ted Chiang</li>
+          <li><span class="bk-num">04</span>A Philosophy of Software Design — Ousterhout</li>
+          <li><span class="bk-num">05</span>Operating Systems: Three Easy Pieces — Arpaci-Dusseau</li>
+        </ul>
+
+        <a href="resume.pdf" class="btn" download>download_resume.pdf ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOBBIES -->
+<section class="section hobbies-section" id="hobbies">
+  <div class="section-header">
+    <span class="sec-num">02</span>
+    <h2 class="sec-title">Interests &amp; Hobbies</h2>
+    <div class="sec-rule"></div>
+  </div>
+
+  <div class="hobbies-bento">
+
+    <div class="bento-card bento-wide">
+      <img src="https://images.unsplash.com/photo-1535909339361-9b7e63b3a85c?w=900&q=80" alt="Mathematics notes" class="bento-img" />
+      <div class="bento-body">
+        <div class="bento-tag">math</div>
+        <h3>Mathematical Problem Solving</h3>
+        <p>I enjoy tackling challenging math problems and exploring elegant solutions. Competed in contests like AIME and still spend time thinking about linear algebra, probability, and optimization outside of class.</p>
+      </div>
+    </div>
+
+    <div class="bento-card">
+      <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=500&q=80" alt="Machine learning visualization" class="bento-img" />
+      <div class="bento-body">
+        <div class="bento-tag">research</div>
+        <h3>Data &amp; AI Research</h3>
+        <p>I like experimenting with machine learning models and statistical methods — from CNNs for medical imaging to modeling real-world datasets.</p>
+      </div>
+    </div>
+
+    <div class="bento-card">
+      <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?w=500&q=80" alt="Tutoring students" class="bento-img" />
+      <div class="bento-body">
+        <div class="bento-tag">community</div>
+        <h3>Teaching &amp; Mentoring</h3>
+        <p>I volunteer as a tutor and enjoy helping students understand math and science concepts. Explaining ideas clearly is one of the best ways to deepen my own understanding.</p>
+      </div>
+    </div>
+
+    <div class="bento-card bento-text-only">
+      <div class="bento-body">
+        <div class="bento-tag">exploration</div>
+        <h3>Learning Across Fields</h3>
+        <p>I enjoy reading and learning about topics beyond statistics and CS.</p>
+        <ul class="hobby-list">
+          <li>Philosophy and social science</li>
+          <li>History and global politics</li>
+          <li>Technology and AI developments</li>
+          <li>Interdisciplinary research</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="section-header">
+      <span class="sec-num">03</span>
+      <h2 class="sec-title">Contact</h2>
+      <div class="sec-rule"></div>
+    </div>
+
+    <div class="contact-layout">
+      <div class="contact-left">
+        <p class="contact-blurb">Open to internships, collabs, and interesting conversations. Response time: usually &lt;24h.</p>
+        <div class="social-links">
+          <a href="https://github.com" target="_blank" class="social-item">
+            <span class="social-key">github</span>
+            <span class="social-arrow">→</span>
+            <span class="social-val">github.com/ezhao2025</span>
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">name<span class="req">*</span></label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">email<span class="req">*</span></label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">message<span class="req">*</span></label>
+          <textarea id="message" name="message" rows="5" placeholder="What's on your mind?" required></textarea>
+        </div>
+        <button type="submit" class="btn" id="submitBtn">send_message()</button>
+        <div class="form-success" id="formSuccess">// message delivered. talk soon.</div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>Evelyn Zhao &copy; <span id="year"></span></span>
+    <span class="footer-mid">Built with HTML + CSS + JS. No frameworks.</span>
+    <nav class="footer-nav">
+      <a href="index.html">home</a>
+      <a href="blog.html">blog</a>
+    </nav>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
